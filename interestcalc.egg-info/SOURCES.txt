@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+interestcalc/__init__.py
+interestcalc/cli.py
+interestcalc/core.py
+interestcalc.egg-info/PKG-INFO
+interestcalc.egg-info/SOURCES.txt
+interestcalc.egg-info/dependency_links.txt
+interestcalc.egg-info/entry_points.txt
+interestcalc.egg-info/top_level.txt
+tests/test_core.py

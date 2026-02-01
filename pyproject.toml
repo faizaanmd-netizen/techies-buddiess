@@ -1,0 +1,16 @@
+[project]
+name = "interestcalc"
+version = "0.1.0"
+description = "Small interest calculator utilities"
+requires-python = ">=3.8"
+
+[project.scripts]
+interestcalc = "interestcalc.cli:main"
+
+[tool.poetry]
+name = "interestcalc"
+version = "0.1.0"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
